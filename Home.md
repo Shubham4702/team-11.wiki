@@ -4,6 +4,7 @@ Shubham N B
 Flat no. S-27 Malu Enclave industrial estate near jewargi cross kalaburagi-585102
 Hobbies: reading ,playing badminton
 
+
 Siddveer M
 shivling nagar kalaburagi -585101
 hobbies: playing badminton
