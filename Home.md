@@ -2,3 +2,16 @@ Welcome to the team-11 wiki!
 
 Shubham N B
 Flat no. S-27 Malu Enclave industrial estate near jewargi cross kalaburagi-585102
+Hobbies: reading ,playing badminton
+
+Siddveer M
+shivling nagar kalaburagi -585101
+hobbies: playing badminton
+
+Amogh v hiremath
+Shreya nagar hubbli-580030
+hobbies:art
+
+Amar V R
+chikkodi -591201
+hobbies:football
