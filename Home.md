@@ -1,11 +1,11 @@
 Welcome to the team-11 wiki!
 
-Shubham N B
+1)Shubham N B
 Flat no. S-27 Malu Enclave industrial estate near jewargi cross kalaburagi-585102
 Hobbies: reading ,playing badminton
 
 
-Siddveer M
+2)Siddveer M
 shivling nagar kalaburagi -585101
 hobbies: playing badminton
 
